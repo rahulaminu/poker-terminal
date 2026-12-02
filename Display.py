@@ -1,4 +1,4 @@
-#Display.py - Sunta Aditya Pangestu
+# Display.py - Sunta Aditya Pangestu
 
 SIMBOL = {"Spades": "♠", "Hearts": "♥", "Diamonds": "♦", "Clubs": "♣"}
 
@@ -38,19 +38,6 @@ def tampilkan_kartu_meja(daftar_kartu):
 
 def tampilkan_kartu_cpu(daftar_kartu):
     print("Kartu CPU  :", kartu_jadi_teks(daftar_kartu))
-
-
-def minta_input_keputusan():
-    while True:
-        jawaban = input("Pilih (Call / Fold): ")
-        jawaban = jawaban.strip().lower()
-
-        if jawaban == "call":
-            return "Call"
-        elif jawaban == "fold":
-            return "Fold"
-        else:
-            print("Input tidak valid, ketik Call atau Fold!")
 
 
 def tampilkan_fold():
