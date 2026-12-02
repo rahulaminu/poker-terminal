@@ -2,9 +2,9 @@ import random
 
 def buat_deck(): 
 
-    daftar_simbol = ['Spades', 'Diamonds', 'Hearts', 'Clubs']
+    daftar_simbol = ('Spades', 'Diamonds', 'Hearts', 'Clubs')
 
-    daftar_angka  = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    daftar_angka  = (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)
 
     deck = []
 
