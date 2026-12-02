@@ -20,22 +20,26 @@ def minta_check_atau_fold():
     """Dipakai di Pre-flop, Flop, dan Turn."""
     while True:
         pilihan = input("Pilih aksi [1] Check  [2] Fold : ").strip().lower()
-        if pilihan in ("1", "check"):
+
+        if pilihan == "1" or pilihan == "check":
             return "Check"
-        if pilihan in ("2", "fold"):
+        elif pilihan == "2" or pilihan == "fold":
             return "Fold"
-        print("Input tidak valid, coba lagi.")
+        else:
+            print("Input tidak valid, coba lagi.")
 
 
 def minta_call_atau_fold():
     """Dipakai di River."""
     while True:
         pilihan = input("Pilih aksi [1] Call  [2] Fold : ").strip().lower()
-        if pilihan in ("1", "call"):
+
+        if pilihan == "1" or pilihan == "call":
             return "Call"
-        if pilihan in ("2", "fold"):
+        elif pilihan == "2" or pilihan == "fold":
             return "Fold"
-        print("Input tidak valid, coba lagi.")
+        else:
+            print("Input tidak valid, coba lagi.")
 
 
 def keputusan_cpu_tahap():
