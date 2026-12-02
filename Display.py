@@ -1,3 +1,5 @@
+#Display.py - Sunta Aditya Pangestu
+
 SIMBOL = {"Spades": "♠", "Hearts": "♥", "Diamonds": "♦", "Clubs": "♣"}
 
 
@@ -39,7 +41,6 @@ def tampilkan_kartu_cpu(daftar_kartu):
 
 
 def minta_input_keputusan():
-    # diulangi sampai inputnya valid
     while True:
         jawaban = input("Pilih (Call / Fold): ")
         jawaban = jawaban.strip().lower()
