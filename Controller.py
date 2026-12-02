@@ -40,7 +40,7 @@ def minta_call_atau_fold():
 
 
 def keputusan_cpu_tahap():
-    """CPU melanjutkan (85%) atau Fold (15%). Tidak ada Bet."""
+    """CPU melanjutkan (50%) atau Fold (50%). Tidak ada Bet."""
     return random.choices(["Lanjut", "Fold"], weights=[50, 50])[0]
 
 
