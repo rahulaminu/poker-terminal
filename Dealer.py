@@ -1,5 +1,3 @@
-import Deck as anggota_1                      
-                                              
                                               
 def bagi_kartu(deck):                         
     kartu_pemain = []                         
