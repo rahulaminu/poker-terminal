@@ -3,7 +3,7 @@ SIMBOL = {"Spades": "♠", "Hearts": "♥", "Diamonds": "♦", "Clubs": "♣"}
 
 def terjemahkan_kartu(kartu):
     angka = kartu[0]
-    simbol = kartu[1]
+    jenis = kartu[1]
 
     if angka == 11:
         teks_angka = "J"
@@ -16,30 +16,30 @@ def terjemahkan_kartu(kartu):
     else:
         teks_angka = str(angka)
 
-    return teks_angka + SIMBOL[simbol]
+    return teks_angka + SIMBOL[jenis]
 
 
 def kartu_jadi_teks(daftar_kartu):
-    hasil = []
+    daftar_teks = []
     for kartu in daftar_kartu:
-        hasil.append(terjemahkan_kartu(kartu))
-    return "  ".join(hasil)
+        daftar_teks.append(terjemahkan_kartu(kartu))
+    return "  ".join(daftar_teks)
 
 
-def tampilkan_kartu_tangan(kartu):
-    print("Kartu kamu :", kartu_jadi_teks(kartu))
+def tampilkan_kartu_tangan(daftar_kartu):
+    print("Kartu kamu :", kartu_jadi_teks(daftar_kartu))
 
 
-def tampilkan_kartu_meja(kartu):
-    print("Kartu meja :", kartu_jadi_teks(kartu))
+def tampilkan_kartu_meja(daftar_kartu):
+    print("Kartu meja :", kartu_jadi_teks(daftar_kartu))
 
 
-def tampilkan_kartu_cpu(kartu):
-    print("Kartu CPU  :", kartu_jadi_teks(kartu))
+def tampilkan_kartu_cpu(daftar_kartu):
+    print("Kartu CPU  :", kartu_jadi_teks(daftar_kartu))
 
 
 def minta_input_keputusan():
-    # ulang terus sampai input-nya valid
+    # diulangi sampai inputnya valid
     while True:
         jawaban = input("Pilih (Call / Fold): ")
         jawaban = jawaban.strip().lower()
